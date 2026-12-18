@@ -1,2 +1,1 @@
-# jenkins-test
-this is for jenking test
+print("hello python")
